@@ -4,7 +4,7 @@
 
 ## English
 
-An AI assistant skill that tests BaZi (八字) day pillars against your own trading history, instead of trusting the textbook.
+An AI assistant skill that reads your BaZi (八字) birth chart, then tests day pillars against your own trading history, instead of trusting the textbook.
 
 **What makes it different:** your real P&L decides, not theory. Ratings are written before the open and scored afterwards, and misses are reported as plainly as hits.
 
@@ -32,7 +32,7 @@ Pick one way.
 
 ## 中文
 
-一个给 AI 助手用的 skill：拿你自己的交易盈亏去检验八字日柱，不直接照搬书上的喜用神。
+一个给 AI 助手用的 skill：先看你的八字命盘，再拿你自己的交易盈亏去检验日柱，不直接照搬书上的喜用神。
 
 **特别的地方：** 真实盈亏说了算。评级在开盘前写好，收盘后打分，没中也照实说。
 

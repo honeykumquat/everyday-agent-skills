@@ -13,7 +13,7 @@
 5. 有了钱，拿自己的盈亏记录看哪些日子适合交易；
 6. 最后回头写一篇诗意的复盘。
 
-每个都能单独用，你可以跳着用，也可以从#1开始。skill 用英文写，AI 会用你说的语言回复。
+每个都能单独用，你可以跳着用，也可以从 #1 开始。skill 用英文写，AI 会用你说的语言回复。
 
 ## Skills
 
@@ -25,7 +25,7 @@
 | 2 | [visual-layout-taste](skills/visual-layout-taste/SKILL.md)<br>视觉排版品味 | 「间距全都一样，页面还是死板。」 | 按人眼看着舒服来排：有重点，有留白，交付前先过审美关。 |
 | 3 | [content-review-gates](skills/content-review-gates/SKILL.md)<br>内容审校把关 | 「我还没点头，AI 就往下走了，尺寸和字幕还漏查。」 | 先查内容和格式，视频再查尺寸、字幕和双语，等你点头才发。 |
 | 4 | [destiny-job-hunt](skills/destiny-job-hunt/SKILL.md)<br>四盘合参找工作 | 「算命的不看我的履历，改简历的不告诉我什么时候动。」 | 四盘合参，先拿你的过往履历验准，再结合真实岗位给方向，按年份给节奏。 |
-| 5 | [bazi-trading-day-backtest](skills/bazi-trading-day-backtest/SKILL.md)<br>八字交易日回测 | 「书上说今天旺我，我的账户不一定同意。」 | 先用你的全部历史盈亏回测每个日干和日支，再给接下来的日子评级：有利、一般、小心。 |
+| 5 | [bazi-trading-day-backtest](skills/bazi-trading-day-backtest/SKILL.md)<br>八字交易日回测 | 「书上说今天旺我，我的账户不一定同意。」 | 先看你的命盘，再用你的全部历史盈亏回测每个日干和日支，最后给接下来的日子评级：有利、一般、小心。 |
 | 6 | [poetic-retro](skills/poetic-retro/SKILL.md)<br>诗意复盘 | 「AI 写的复盘，不是流水账就是鸡汤。」 | 先看清这段时间的真实状态，再配一句贴切的古诗文：日复盘放开头，其它放结尾。 |
 
 ## 不知道先装哪个？按你当下的事选一组

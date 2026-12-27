@@ -25,7 +25,7 @@ Ordered as one person's journey.
 | 2 | [visual-layout-taste](skills/visual-layout-taste/SKILL.md) | "Everything is evenly spaced, and the page still looks stiff." | Arranges by what feels comfortable to the eye: a clear focus, room to breathe, and a look-over before delivery. |
 | 3 | [content-review-gates](skills/content-review-gates/SKILL.md) | "AI went ahead before I said yes, and missed the size and the captions." | Checks content and format, plus size, captions and both languages for video, then waits for your approval before anything goes out. |
 | 4 | [destiny-job-hunt](skills/destiny-job-hunt/SKILL.md) | "Fortune tellers ignore my resume. Resume advice never tells me when to move." | Reads four birth charts, checks them against your past first, then points to directions that fit real job descriptions, with a year-by-year rhythm. |
-| 5 | [bazi-trading-day-backtest](skills/bazi-trading-day-backtest/SKILL.md) | "The book says it's my lucky day. My account doesn't always agree." | Tests each day stem and branch against your full trading history, then rates upcoming days: favorable, neutral or caution. |
+| 5 | [bazi-trading-day-backtest](skills/bazi-trading-day-backtest/SKILL.md) | "The book says it's my lucky day. My account doesn't always agree." | Reads your birth chart, tests each day stem and branch against your full trading history, then rates upcoming days: favorable, neutral or caution. |
 | 6 | [poetic-retro](skills/poetic-retro/SKILL.md) | "My AI-written retro reads like a log, or a motivational poster." | Finds what the period was really like, then adds one classical line that fits: first in a daily retro, last in longer ones. |
 
 ## Not sure where to start? Pick one combo
