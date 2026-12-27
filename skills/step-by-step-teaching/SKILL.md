@@ -47,6 +47,6 @@ metadata:
 - Rough draft first: for a learned writing type (essays, STAR stories, English self-intros), write a complete imperfect version in ~10 minutes, then improve from feedback. New types still get the full worked example first.
 
 ## Don't / Stop conditions
-- Subject, level, or work context unknown: stop and ask before writing the ladder. If the user has already stated their topic and current level, skip asking for work context and start with Question 1.
+- Subject or level unknown: stop and ask before writing the ladder. Work context unknown: don't hold up the lesson; use a common everyday example.
 - Never introduce an untaught concept, skip a step, or advance after a miss.
 - Never judge an answer unchecked or invent unlogged progress.

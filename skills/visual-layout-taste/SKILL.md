@@ -31,7 +31,7 @@ When making a carousel, overview card set, or launch graphic that introduces a b
 2. **Numbered overview grid**: Cards numbered 01 to 0N, each with a one-line plain-language description of what it does, and a footer line saying to install one combo at a time instead of everything at once.
 3. **Consistent-field detail cards**: Group 3 or 4 items per slide under the same fixed short labels (for example Setup / Source / Limits / License) instead of dense paragraphs, stating prerequisites and limits up front.
 4. **Scenario combos slide**: Make a "Pick one combo" page (A+B / C+D / E+F) that maps the items to 3 concrete user situations. Switch to a dark palette for this page only if the user's approved palette allows it; otherwise stay in their approved palette and vary the layout, so the set does not feel visually flat.
-5. **3-step install, verification and safety checklist**: Keep setup to 3 numbered steps (check what is already installed, approve one group, then verify the rendered layout visually before delivering), plus a compact 2 by 3 pre-install checklist card.
+5. **3-step install, verification and safety checklist**: Keep setup to 3 numbered steps (check what is already installed, approve one group, then verify with real data in a fresh session), plus a compact 2 by 3 pre-install checklist card.
 
 ## Check before delivering
 - Review the visual the way a human eye actually sees it: what stands out first, what feels cramped, and whether it reads as refined. Whenever unsure whether a layout or color scheme looks refined or well-designed, search the web for well-designed editorial references and color palettes rather than guessing.
