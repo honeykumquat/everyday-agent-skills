@@ -1,3 +1,5 @@
+![Everyday Agent Skills](assets/cover-1280x640.png)
+
 [English](README.md)
 
 # Everyday Agent Skills
