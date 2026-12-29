@@ -5,7 +5,7 @@ description: >-
   questions, or says a lesson was too hard: teach in a strict easy-to-hard ladder, one new
   concept at a time. Do not use for one-off explanations, answers or summaries.
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   updated: "2026-12-29"
 ---
 # Step-by-step teaching
@@ -48,5 +48,5 @@ metadata:
 
 ## Don't / Stop conditions
 - Subject or level unknown: stop and ask before writing the ladder. Work context unknown: don't hold up the lesson; use a common everyday example.
-- Never introduce an untaught concept, skip a step, or advance after a miss.
+- Never introduce an untaught concept, skip a step, or advance after a miss, even if the learner asks to jump ahead. If they face a deadline, offer a workaround that needs no new concept, then return to the current step.
 - Never judge an answer unchecked or invent unlogged progress.

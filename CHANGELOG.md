@@ -2,6 +2,10 @@
 
 All notable changes to Everyday Agent Skills are recorded here.
 
+## v1.0.2 (2026-12-29)
+
+- step-by-step-teaching: keeps to the current step even when the learner asks to jump ahead or has a deadline, and offers a workaround that needs nothing new.
+
 ## v1.0.1 (2026-12-29)
 
 - Install: added a note to choose Global, so the skills work in every folder.
