@@ -2,7 +2,7 @@
 
 All notable changes to Everyday Agent Skills are recorded here.
 
-## v1.0.0 (2026-12-26)
+## v1.0.0 (2026-12-29)
 
 Initial release with six skills:
 

@@ -9,7 +9,7 @@ description: >-
   kickoffs, reminders, ordinary chat, or any message that is not a review.
 metadata:
   version: "1.0.0"
-  updated: "2026-12-26"
+  updated: "2026-12-29"
 ---
 # Poetic retro
 

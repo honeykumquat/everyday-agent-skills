@@ -3,7 +3,7 @@ name: "bazi-trading-day-backtest"
 description: "Backtest which BaZi (八字) day pillars a person wins or loses money on against their full trade P&L history, rate upcoming trading days as favorable, neutral or caution (有利/一般/小心), and review the rule. Use when someone asks which day pillars suit their trading. Do not use for general BaZi readings, trading advice, or without trade history."
 metadata:
   version: "1.0.0"
-  updated: "2026-12-26"
+  updated: "2026-12-29"
 ---
 
 # BaZi trading-day backtest

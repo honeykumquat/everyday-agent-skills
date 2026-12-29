@@ -3,7 +3,7 @@ name: "destiny-job-hunt"
 description: "Career guidance from four birth charts (BaZi 八字, Zi Wei Dou Shu 紫微斗数, Western, Qi Zheng Si Yu 七政四余) plus a real resume: check the charts against the user's past first, then suggest job directions, resume keywords, yearly rhythm and good days to apply or interview. Use when someone shares birth details and asks what work suits them, whether to change career, how to position a resume, or when to push or apply. Do not use for general career or resume advice with no interest in charts, or questions about health, marriage, lifespan or another person's fate."
 metadata:
   version: "1.0.0"
-  updated: "2026-12-26"
+  updated: "2026-12-29"
 ---
 
 # Four-chart career reading
