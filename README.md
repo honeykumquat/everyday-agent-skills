@@ -38,7 +38,7 @@ Ordered as one person's journey.
 
 Pick one way.
 
-- **Command line:** install Node.js, then run `npx skills add honeykumquat/everyday-agent-skills` and pick the skills and your AI tools.
+- **Command line:** install Node.js, then run `npx skills add honeykumquat/everyday-agent-skills` and pick the skills and your AI tools. When it asks for the installation scope, choose Global so they work in every folder.
 - **AI apps that accept skill uploads:** on this page, choose Code > Download ZIP, unzip it, then zip the one folder you want from `skills/` and upload that. If the zip is refused, upload only the `SKILL.md` inside.
 - **Any other AI assistant:** attach `SKILL.md` to your chat and say "Follow this skill."
 
@@ -55,5 +55,5 @@ Maintained by Honey Kumquat. Questions or ideas? Open an issue in this repositor
 
 ## Updates
 
-- **Command line:** run `npx skills update`.
+- **Command line:** run `npx skills update` and choose Global if you installed that way.
 - **Manual install:** on this page, choose Watch > Custom > Releases to be notified of new versions. Then download the new ZIP and replace the old skill.

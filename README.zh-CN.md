@@ -38,7 +38,7 @@
 
 任选一种。
 
-- **会用命令行：** 先装好 Node.js，再运行 `npx skills add honeykumquat/everyday-agent-skills`，选要装的 skill 和你的 AI 工具。
+- **会用命令行：** 先装好 Node.js，再运行 `npx skills add honeykumquat/everyday-agent-skills`，选要装的 skill 和你的 AI 工具。问到安装范围时选 Global，在哪个文件夹都能用。
 - **能上传 skill 的 AI 应用：** 在本页点 Code > Download ZIP，解压，把 `skills/` 里要用的那个文件夹单独压成 zip 上传。传不上去，就只传里面的 `SKILL.md`。
 - **其它 AI 助手：** 把 `SKILL.md` 传进对话，说「照这份 skill 做」。
 
@@ -55,5 +55,5 @@
 
 ## 获取更新
 
-- **会用命令行：** 运行 `npx skills update`。
+- **会用命令行：** 运行 `npx skills update`；装的时候选了 Global，这里也选 Global。
 - **手动安装：** 在本页点 Watch > Custom > Releases，有新版会通知你。收到后重新下载 ZIP，用新的换掉旧的。

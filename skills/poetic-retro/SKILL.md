@@ -8,7 +8,7 @@ description: >-
   opens with it; every other cadence closes with it. Do not use for morning
   kickoffs, reminders, ordinary chat, or any message that is not a review.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   updated: "2026-12-29"
 ---
 # Poetic retro
@@ -50,7 +50,7 @@ Fit to the period matters more than fame. Don't invent a mood the records don't 
 ## 5. Format it
 Place as in section 1. Quote in the original language:
 - Chinese: `—— 原句（作者《篇名》）`
-- English: `— Line (Author, Title)`
+- English: `— Line (Author, Title if it has one)`
 
 Optionally add a short half-line (≤15 characters/words) linking it to the period, only if the link isn't obvious. No long explanation. For archaic language (e.g. Middle English), a brief gloss is fine.
 

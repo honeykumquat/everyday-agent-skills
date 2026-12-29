@@ -21,7 +21,7 @@ An AI assistant skill that reads your BaZi (八字) birth chart, then tests day 
 ### Install
 Pick one way.
 
-- **Command line:** install Node.js, then run `npx skills add honeykumquat/everyday-agent-skills --skill bazi-trading-day-backtest` and pick your AI tools.
+- **Command line:** install Node.js, then run `npx skills add honeykumquat/everyday-agent-skills --skill bazi-trading-day-backtest` and pick your AI tools. When it asks for the installation scope, choose Global so it works in every folder.
 - **AI apps that accept skill uploads:** on the repository's main page, choose Code > Download ZIP, unzip it, then zip the `skills/bazi-trading-day-backtest/` folder and upload that. If the zip is refused, upload only the `SKILL.md` inside.
 - **Any other AI assistant:** attach `SKILL.md` to your chat and say "Follow this skill."
 
@@ -49,7 +49,7 @@ Pick one way.
 ### 安装
 任选一种。
 
-- **会用命令行：** 先装好 Node.js，再运行 `npx skills add honeykumquat/everyday-agent-skills --skill bazi-trading-day-backtest`，选你的 AI 工具。
+- **会用命令行：** 先装好 Node.js，再运行 `npx skills add honeykumquat/everyday-agent-skills --skill bazi-trading-day-backtest`，选你的 AI 工具。问到安装范围时选 Global，在哪个文件夹都能用。
 - **能上传 skill 的 AI 应用：** 在仓库首页点 Code > Download ZIP，解压，把 `skills/bazi-trading-day-backtest/` 文件夹单独压成 zip 上传。传不上去，就只传里面的 `SKILL.md`。
 - **其它 AI 助手：** 把 `SKILL.md` 传进对话，说「照这份 skill 做」。
 

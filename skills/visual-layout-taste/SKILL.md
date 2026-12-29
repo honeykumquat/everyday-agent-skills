@@ -6,7 +6,7 @@ description: >-
   palettes first and lay it out by human-eye comfort, not rigid equal spacing.
   Do not use for plain text, data-only files, or tasks with no visual output.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   updated: "2026-12-29"
 ---
 # Visual layout taste
@@ -14,7 +14,7 @@ metadata:
 The user judges layouts by eye. Equal spacing is not the goal; comfort is.
 
 ## Color first
-- If the user already has a finalized or approved color palette, ask first whether to reuse that fixed palette before creating any new visual or image. Never invent a new palette from scratch without checking.
+- If the user already has a finalized or approved color palette, ask first whether to reuse that fixed palette before creating any new visual or image. In that case, never invent a new palette from scratch without checking.
 
 ## Apply the layout rules
 1. Never default to equal-width columns or equal gaps. Give space by content weight: heavier items get more room, light items less.
@@ -40,6 +40,6 @@ When making a carousel, overview card set, or launch graphic that introduces a b
 - Report what you judged, what you checked, and what you didn't.
 
 ## Don't / Stop conditions
-- Don't know whether the user has a fixed palette, or whether to reuse it: ask before creating the visual.
+- A brand, existing design or saved palette comes up (in the request, files or memory) and it's unclear whether to reuse its colors: ask before creating the visual. If nothing points to a fixed palette, pick a fitting one and say it can be swapped.
 - Can't render or view the output: don't call it checked; say it wasn't visually reviewed.
 - Missing content, brand assets or required format: stop and ask; never fill gaps with invented content.

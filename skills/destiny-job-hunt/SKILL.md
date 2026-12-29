@@ -2,7 +2,7 @@
 name: "destiny-job-hunt"
 description: "Career guidance from four birth charts (BaZi 八字, Zi Wei Dou Shu 紫微斗数, Western, Qi Zheng Si Yu 七政四余) plus a real resume: check the charts against the user's past first, then suggest job directions, resume keywords, yearly rhythm and good days to apply or interview. Use when someone shares birth details and asks what work suits them, whether to change career, how to position a resume, or when to push or apply. Do not use for general career or resume advice with no interest in charts, or questions about health, marriage, lifespan or another person's fate."
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   updated: "2026-12-29"
 ---
 
@@ -17,13 +17,15 @@ Ask for missing items in one message:
 1. **Birth details (required):** Gregorian date, time to the minute if known, birth city, sex as traditional charting uses it. City gives true solar time (真太阳时) and Western houses; sex gives the luck pillar (大运) direction.
 2. **Experience (past check, role and resume advice):** resume upload or pasted LinkedIn text (export: Profile → More → Save to PDF). If a LinkedIn link can't be read, ask for text or PDF.
 3. **Optional:** cities or remote, minimum salary, target roles or JDs, available days.
+4. **Charts you already have (optional):** screenshots or text from a charting app.
 
 **Birth details only:** ask once for a resume or work history; accuracy may drop without the past check. If still none: describe chart strengths, skip the past check and role/resume advice, mark years and near-term dates "low confidence, reference only".
 
 **No birth time:** use only three BaZi pillars, the Western Sun, and the Moon only if its sign is certain that day. Skip Zi Wei, Qi Zheng, Ascendant, Midheaven, houses, interview hours. Past-check with three pillars, medium confidence at most (skip it if no resume either); luck pillar start ages are approximate. Give years and days without hours unless Step 4.3 applies. Without Zi Wei, no year is Push; Steady at most. Say what can't be done.
 
 ## Step 2: Cast the four charts
-Prefer a calendar or ephemeris library; otherwise cast by hand and say "cast by hand, please check with charting software".
+For anything you cast, prefer a calendar or ephemeris library; otherwise cast by hand and say "cast by hand, please check with charting software".
+- **Charts from the user:** check that they fit the birth details first, including true solar time and daylight saving. If they fit, use them and cast only what's missing. If they don't, or they show an hour when no birth time was given, say what differs and ask which is right before going on. If only the school differs (e.g. the Four Transformations version), keep theirs and name it.
 - **Time correction:** convert clock time to true solar time using birthplace longitude and that date's equation of time (均时差); never one fixed yearly offset. If daylight saving was in force (e.g. China 1986–1991), subtract one hour first. Near a 时辰 boundary, give both possibilities.
 - **BaZi (八字):** four pillars, hidden stems (藏干), Ten Gods (十神), structure (格局), day master strength (日主强弱), favorable elements (喜用). Year pillar changes at 立春, not January 1 or Chinese New Year; month pillar at the 节, not the 中气. For 23:00–24:00 true solar time (晚子时), state which school you follow for the day pillar. Luck pillars run forward for men born in yang years and women born in yin years, backward otherwise. Start age: days to the next 节 (forward) or previous 节 (backward); 3 days = 1 year, 1 day = 4 months, 1 时辰 = 10 days. List each luck pillar's years.
 - **Zi Wei Dou Shu (紫微斗数):** convert to lunar; for leap-month (闰月) births, state which month you count. From 寅 as month 1, count forward to the birth month; from there count backward from 子 to the birth hour: the Life Palace (命宫). Its stem-branch nayin (纳音) sets the Five Element Bureau (五行局). Place 紫微, 天府 and the other main stars, natal Four Transformations (四化), and each decade's (大限) palace and ages. The first decade starts in the Life Palace at nominal age (虚岁) = bureau number (2 for 水二局); decades follow the luck pillar direction rule. State which transformation version you use (e.g. 戊, 庚, 壬 differ).
@@ -84,7 +86,7 @@ Cover 5–10 years from this year:
 - **Push (冲刺):** the year supports the favorable elements, and the Zi Wei year (流年) or current decade (大限) is also good (reaches Career, Wealth or Life Palace, or meets 化禄 or 化权). Both systems must agree. Good for job changes, promotion, salary talks, new directions.
 - **Steady (稳步):** mixed, or only one system positive. Good for current-role results, learning and networking.
 - **Rest (休整):** clashes with the day or month branch, unfavorable elements dominate, or the Zi Wei year meets 化忌. Good for holding ground. Say "a year to consolidate", not "a bad year".
-- **Both at once:** Push signals plus a clash or 化忌 = Steady.
+- **Both at once:** any Push signal, even from one system, plus any Rest signal = Steady. No signal of either kind = Steady too. A good decade (大限) on its own doesn't cancel a Rest signal.
 - **Why:** one sentence on what BaZi and Zi Wei each show, e.g. "丁未 brings Output (伤官) for a 甲 day master, but 未 clashes with 丑, so expect change; the Zi Wei year reaches the Career Palace".
 - Mark luck pillar or decade changes; direction often shifts nearby.
 - Medium confidence: write "medium confidence, reference only" above the table. Mostly misses: omit it. No resume: "low confidence, reference only".

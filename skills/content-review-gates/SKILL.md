@@ -8,7 +8,7 @@ description: >-
   private notes, internal records, or messages that are not content meant for
   an audience.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   updated: "2026-12-29"
 ---
 # Content review gates
@@ -49,6 +49,6 @@ Verify requirements from the user's actual needs and current platform rules when
 Passing the card enables an owner review; it is never permission to publish.
 
 ## Don't / Stop conditions
-- Target platform unknown or its current rules can't be verified: stop and ask; never assume default dimensions, duration or norms.
+- Target platform unknown: stop and ask. Platform known but its current rules can't be verified: finish the review, mark those rules, dimensions and durations "unverified, check the platform's latest guidelines", and never assume defaults. Don't end on a plain pass: write "pass, except unverified rules" and list them.
 - Owner approval missing or ambiguous for this exact item and destination: hold; never publish, upload, post or change settings.
 - Artifact can't be inspected (missing file, unplayable video): report it as unverified; never mark it passed.
